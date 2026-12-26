@@ -49,8 +49,7 @@ class RbbText:
      "s" : 200, \
      "t" : 300, \
      "u" : 190, "v" : 100, \
-     "x" : 600, \
-     "w" : 160, \
+     "x" : 600 \
     }
     #
     ballgamescorepages = { \
