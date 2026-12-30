@@ -31,7 +31,7 @@ teletext: interactive assistant with typed commands &rarr; `getVideoText.py`
 
 Through teletext, the following things are available
 * Weather
-  * weather forecast from teletext: Berlin https://www.rbbtext.de/162
+  * weather forecast for Berlin rbb24.de, see also [this script](https://github.com/DGrothe-PhD/tampermonkeySkripte/tree/main/Barrierefreiheit) to navigate to the forecast table and read out how the weather is going to be.
 * Sports
   * latest Bundesliga results
   * UEFA Euro 2024

@@ -9,7 +9,6 @@ import pywhatkit
 import wikipedia
 
 from speakerSetup import SpeakerStatus
-from videoText import RbbWeather
 from videoText import ARDText
 
 ## We'll set German wikipedia as default.
@@ -130,11 +129,10 @@ def runJarvis():
         date = datetime.datetime.now().strftime('%W. KW, %A den %d. %B %Y')
         print(date)
         speaker.talk(date)
-    #
-    elif 'wetter' in command:
-        textHeute = RbbWeather()
-        print(textHeute.content)
-        speaker.talk(textHeute.content)
+    elif 'über diese app' in command:
+        textmessage = 'Ich kann YouTube abspielen oder Börsenkurse abrufen, aber nicht alles. RBB-Wetter wird nur noch über den Browser angeboten.'
+        print(textmessage)
+        speaker.talk(textmessage)
     #
     elif 'stop listening' in command or 'stop listing' in command \
     or (command.startswith('stop') and len(command)< 50):
